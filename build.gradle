@@ -156,7 +156,6 @@ dependencies {
     implementation fg.deobf("curse.maven:sophisticated-core-618298:5870031")
     implementation fg.deobf("curse.maven:immediatelyfast-686911:6312263")
     implementation fg.deobf("curse.maven:ftb-library-forge-404465:8230545")  // FTB Library Forge (1.19.2)
-    implementation fg.deobf("curse.maven:modern-ui-352491:5229370")
     implementation fg.deobf("curse.maven:architectury-api-419699:5137942")
 
     // TODO(1.19.2): Configured has a 1.19.2 release (2.1.1).

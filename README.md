@@ -13,17 +13,19 @@ My work here is the Forge 1.19.2 backport and compatibility integration. The [20
 ## Run or build
 
 1. Verify **OpenGL 4.6** support in the graphics driver. Put the matching CurseForge file in the client profile’s `mods/` folder. Leave it off dedicated servers.
-2. For development, set `JAVA_HOME` to JDK 17. The checked-in Gradle settings point to a Windows JDK. Override that path locally. From the repository root use one of these commands.
+2. Set `JAVA_HOME` to a local JDK 17. The Gradle 7.5 wrapper and CI use Java 17. If you use an IDE, select the same JDK for Gradle. From the repository root, use the commands for your shell and check the JVM line before building.
 
 ~~~powershell
-.\gradlew.bat "-Dorg.gradle.java.home=$env:JAVA_HOME" build
+.\gradlew.bat --version
+.\gradlew.bat build
 ~~~
 
 ~~~sh
-bash gradlew "-Dorg.gradle.java.home=$JAVA_HOME" build
+bash gradlew --version
+bash gradlew build
 ~~~
 
-3. Allow access to the wrapper mirror and configured Maven repositories. Look in `build/libs/` after success. These commands have not been validated on a clean machine.
+3. Allow access to the Gradle distribution and configured Maven repositories. Look in `build/libs/` after success. These commands have not been validated on a clean machine.
 
 ## Reproduce a rendering issue
 
